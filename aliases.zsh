@@ -10,7 +10,7 @@ alias df='df -h'
 alias en='LANG=en_US.UTF-8'
 alias g='git'
 alias ip='ip -c=auto'
-alias n='nload'
+alias n='nload-rs'
 alias v='nvim'
 
 alias _='sudo'
