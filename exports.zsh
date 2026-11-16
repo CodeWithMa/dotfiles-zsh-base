@@ -13,8 +13,8 @@ fi
 export SPICE_NOGRAB=1
 
 # Load secrets
-if [[ -f /var/run/secrets/"$(whoami)"-env ]]; then
+if [[ -f /var/run/secrets/"${USER}"-env ]]; then
   set -a
-  source /var/run/secrets/"$(whoami)"-env
+  source /var/run/secrets/"${USER}"-env
   set +a
 fi
