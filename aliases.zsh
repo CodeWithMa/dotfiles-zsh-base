@@ -11,6 +11,7 @@ alias en='LANG=en_US.UTF-8'
 alias g='git'
 alias ip='ip -c=auto'
 alias n='nload-rs'
+alias ranger='ranger-rs'
 alias v='nvim'
 
 alias _='sudo'
